@@ -1,0 +1,6 @@
+{
+  "baseUrl": "http://localhost:8000",
+  "scanner": "placeholder-token-or-role",
+  "admin": "placeholder-admin-bearer-token",
+  "user": "placeholder-user-bearer-token"
+}

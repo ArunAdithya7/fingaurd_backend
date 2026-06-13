@@ -1,0 +1,106 @@
+[
+  {
+    "path": "/auth/signup",
+    "method": "POST",
+    "expected_access": "public",
+    "auth_type": "none",
+    "safe": false,
+    "description": "User signup"
+  },
+  {
+    "path": "/auth/login",
+    "method": "POST",
+    "expected_access": "public",
+    "auth_type": "none",
+    "safe": true,
+    "description": "User login"
+  },
+  {
+    "path": "/financial/income",
+    "method": "POST",
+    "expected_access": "protected:X-User-Id",
+    "auth_type": "x-user-id",
+    "safe": false,
+    "description": "Add income transaction"
+  },
+  {
+    "path": "/financial/expense",
+    "method": "POST",
+    "expected_access": "protected:X-User-Id",
+    "auth_type": "x-user-id",
+    "safe": false,
+    "description": "Add expense transaction"
+  },
+  {
+    "path": "/financial/asset",
+    "method": "POST",
+    "expected_access": "protected:X-User-Id",
+    "auth_type": "x-user-id",
+    "safe": false,
+    "description": "Add asset"
+  },
+  {
+    "path": "/financial/liability",
+    "method": "POST",
+    "expected_access": "protected:X-User-Id",
+    "auth_type": "x-user-id",
+    "safe": false,
+    "description": "Add liability"
+  },
+  {
+    "path": "/dashboard/summary",
+    "method": "GET",
+    "expected_access": "protected:Bearer",
+    "auth_type": "bearer",
+    "safe": true,
+    "description": "Dashboard summary"
+  },
+  {
+    "path": "/risk/analysis",
+    "method": "GET",
+    "expected_access": "protected:Bearer",
+    "auth_type": "bearer",
+    "safe": true,
+    "description": "Risk analysis"
+  },
+  {
+    "path": "/forecast/summary",
+    "method": "GET",
+    "expected_access": "protected:Bearer",
+    "auth_type": "bearer",
+    "safe": true,
+    "description": "Forecast summary"
+  },
+  {
+    "path": "/recommendations/summary",
+    "method": "GET",
+    "expected_access": "protected:Bearer",
+    "auth_type": "bearer",
+    "safe": true,
+    "description": "Recommendations summary"
+  },
+  {
+    "path": "/profile/me",
+    "method": "GET",
+    "expected_access": "protected:Bearer",
+    "auth_type": "bearer",
+    "safe": true,
+    "description": "Get current user profile"
+  },
+  {
+    "path": "/profile/update",
+    "method": "PUT",
+    "expected_access": "protected:Bearer",
+    "auth_type": "bearer",
+    "safe": false,
+    "description": "Update profile"
+  },
+  {
+    "path": "/profile/change-password",
+    "method": "PUT",
+    "expected_access": "protected:Bearer",
+    "auth_type": "bearer",
+    "safe": false,
+    "description": "Change password"
+  }
+]
